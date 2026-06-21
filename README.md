@@ -9,6 +9,9 @@ game stays in sync in real time.
 It's built as plain HTML/CSS/JS with **zero build step**, so it deploys
 straight to GitHub Pages.
 
+# Empire Lane — an online tycoon board game
+
+[![Deployment Status](https://img.shields.io/badge/Play_Game-Live_on_GitHub_Pages-success?style=for-the-badge&logo=github)](https://vamsi-sys.github.io/Empires-Lane-Multiplayer-Game/)
 ---
 
 ## How the multiplayer works (read this first)
